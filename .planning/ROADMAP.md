@@ -28,7 +28,11 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Hero headline is immediately visible on load (opacity: 1), then a CSS glitch effect plays on the headline and a CRT scanline sweep passes over the section
   4. Scrolling down from the hero triggers a parallax transition; product grid items animate in (fade/clip) as they enter the viewport
   5. A user who has `prefers-reduced-motion` enabled sees no animation — the layout and content are fully readable without motion
-**Plans**: TBD
+**Plans**: 3 plans
+Plans:
+- [ ] 01-01-PLAN.md — Global design system: dark theme activation, neon glow utilities, CRT scanline utilities, glitch keyframes (globals.css + tailwind.config.js + layout.tsx)
+- [ ] 01-02-PLAN.md — Homepage hero + scroll animations: glitch headline, CRT fade, parallax scroll, product reveal (install motion, new client components)
+- [ ] 01-03-PLAN.md — Component redesign: brutalist nav grid, mobile SideMenu dark styling, product card double-border
 **UI hint**: yes
 
 ### Phase 2: Gallery Backend Module
@@ -61,6 +65,6 @@ Phases execute in numeric order: 1 → 2 → 3
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Visual System + Homepage | 0/TBD | Not started | - |
+| 1. Visual System + Homepage | 0/3 | Not started | - |
 | 2. Gallery Backend Module | 0/TBD | Not started | - |
 | 3. Gallery UI | 0/TBD | Not started | - |
