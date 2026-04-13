@@ -85,22 +85,43 @@
 
 ## Traceability
 
-*(Populated during roadmap creation)*
-
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| VIS-01–06 | TBD | Pending |
-| HERO-01–04 | TBD | Pending |
-| SCRL-01–03 | TBD | Pending |
-| GALL-01–05 | TBD | Pending |
-| GADM-01–06 | TBD | Pending |
-| GMOD-01–05 | TBD | Pending |
+| VIS-01 | Phase 1 | Pending |
+| VIS-02 | Phase 1 | Pending |
+| VIS-03 | Phase 1 | Pending |
+| VIS-04 | Phase 1 | Pending |
+| VIS-05 | Phase 1 | Pending |
+| VIS-06 | Phase 1 | Pending |
+| HERO-01 | Phase 1 | Pending |
+| HERO-02 | Phase 1 | Pending |
+| HERO-03 | Phase 1 | Pending |
+| HERO-04 | Phase 1 | Pending |
+| SCRL-01 | Phase 1 | Pending |
+| SCRL-02 | Phase 1 | Pending |
+| SCRL-03 | Phase 1 | Pending |
+| GMOD-01 | Phase 2 | Pending |
+| GMOD-02 | Phase 2 | Pending |
+| GMOD-03 | Phase 2 | Pending |
+| GMOD-04 | Phase 2 | Pending |
+| GMOD-05 | Phase 2 | Pending |
+| GALL-01 | Phase 3 | Pending |
+| GALL-02 | Phase 3 | Pending |
+| GALL-03 | Phase 3 | Pending |
+| GALL-04 | Phase 3 | Pending |
+| GALL-05 | Phase 3 | Pending |
+| GADM-01 | Phase 3 | Pending |
+| GADM-02 | Phase 3 | Pending |
+| GADM-03 | Phase 3 | Pending |
+| GADM-04 | Phase 3 | Pending |
+| GADM-05 | Phase 3 | Pending |
+| GADM-06 | Phase 3 | Pending |
 
 **Coverage:**
-- v1 requirements: 24 total
-- Mapped to phases: TBD
-- Unmapped: TBD
+- v1 requirements: 29 total (note: original doc stated 24 — actual count from listed requirements is 29)
+- Mapped to phases: 29/29
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-04-12*
-*Last updated: 2026-04-12 after initial definition*
+*Last updated: 2026-04-12 after roadmap creation — full traceability populated*
