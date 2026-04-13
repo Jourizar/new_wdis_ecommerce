@@ -227,15 +227,16 @@ export default function GlitchTitle({ text, className = "" }: GlitchTitleProps) 
     "after:animate-glitch-burst-pink",
   ].join(" ") : ""
 
+  // GlitchTitle is an absolutely positioned overlay over the static <span>WDIS</span>
+  // in hero/index.tsx. It renders NO visible text itself — it only provides the
+  // ::before (cyan) and ::after (pink) glitch pseudo-elements.
+  // This is why aria-hidden="true" is set below.
   return (
     <span
-      className={`${baseClasses} ${glitchClasses}`}
+      className={`absolute inset-0 ${glitchClasses}`}
       data-text={text}
-      aria-label={text}
-    >
-      {/* Base text — always visible, always opacity:1 — this is the LCP element */}
-      {text}
-    </span>
+      aria-hidden="true"
+    />
   )
 }
 ```
@@ -454,13 +455,18 @@ const BackgroundBlobs = () => (
 // h1 is rendered here (Server Component) so it is in the initial HTML at opacity:1
 const ForegroundContent = () => (
   <div className="absolute inset-0 flex flex-col justify-center items-center text-center small:p-32 gap-8">
-    {/* Static h1 — LCP element. Always visible. GlitchTitle overlays this after hydration. */}
+    {/*
+      HERO-01: h1 contains a STATIC text span so "WDIS" appears in server HTML at opacity:1.
+      GlitchTitle is absolutely positioned over it — adds glitch pseudo-elements after hydration.
+      view-source must show <h1>...<span>WDIS</span>... in the raw HTML.
+    */}
     <h1
-      className="font-display font-black uppercase leading-none text-[clamp(4rem,14vw,10rem)] text-brand-cream"
+      className="font-display font-black uppercase leading-none text-[clamp(4rem,14vw,10rem)] text-brand-cream relative"
       aria-label="WDIS"
     >
-      {/* GlitchTitle renders as a <span> that positions itself over this text.
-          The fallback (before hydration) shows the plain h1 text below. */}
+      {/* Static span — SSR-rendered, always visible, always opacity:1 — this IS the LCP element */}
+      <span className="text-glow-cream">WDIS</span>
+      {/* GlitchTitle overlays after hydration — absolutely positioned, aria-hidden */}
       <GlitchTitle text="WDIS" />
     </h1>
 
